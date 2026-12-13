@@ -6,4 +6,7 @@ uv pip install <packages name>
 
 uv pip install -r requirements.txt
 
+streamlit run app.py --server.headless true  
+"--server.headless true is to run the server without opening browser automatically."
+
 uvicorn main:app --reload
