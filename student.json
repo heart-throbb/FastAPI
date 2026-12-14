@@ -9,9 +9,9 @@
     "S002": {
         "name": "Sugar",
         "age": 21,
-        "email": "sugar@example.com",
         "course": "Data Science",
-        "marks": 85
+        "marks": 90,
+        "email": "sugar@example.com"
     },
     "S003": {
         "name": "Arcane",

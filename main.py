@@ -1,6 +1,7 @@
 from fastapi import FastAPI, Path, HTTPException, Query
 import json
 from pydantic import Field, BaseModel, field_validator, computed_field, EmailStr
+from fastapi.middleware.cors import CORSMiddleware
 
 # for swagger
 from fastapi.openapi.docs import get_swagger_ui_html
@@ -16,6 +17,15 @@ async def custom_swagger_docs():
         swagger_js_url="https://unpkg.com/swagger-ui-dist@5.36.0/swagger-ui-bundle.js",
         swagger_css_url="https://unpkg.com/swagger-ui-dist@5.36.0/swagger-ui.css",
     )
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,  # allow cookies,
+    allow_headers=["*"],  # Authorization allow
+    allow_methods=["*"],
+)
 
 
 # helper func1
@@ -46,7 +56,7 @@ def get_all_students():
 
 
 ##### Path Param
-@app.get("/student/{student_id}")
+@app.get("/students/{student_id}")
 def get_student(
     student_id: str = Path(..., description="The id of student", examples=["S001"])
 ):
