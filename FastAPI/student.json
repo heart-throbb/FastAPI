@@ -1,0 +1,51 @@
+{
+    "S001": {
+        "name": "Baka",
+        "age": 25,
+        "course": "Django",
+        "marks": 100,
+        "email": "baka1234@example.com"
+    },
+    "S002": {
+        "name": "Sugar",
+        "age": 21,
+        "course": "Data Science",
+        "marks": 90,
+        "email": "sugar@example.com"
+    },
+    "S003": {
+        "name": "Arcane",
+        "age": 19,
+        "email": "arcane@example.com",
+        "course": "Python",
+        "marks": 67
+    },
+    "S004": {
+        "name": "Mochi",
+        "age": 22,
+        "email": "mochi@example.com",
+        "course": "Web Development",
+        "marks": 78
+    },
+    "S005": {
+        "name": "Panda",
+        "age": 20,
+        "email": "panda@example.com",
+        "course": "Data Science",
+        "marks": 54
+    },
+    "S006": {
+        "name": "Heartthrob",
+        "age": 29,
+        "course": "Django",
+        "marks": 95,
+        "email": "heartthrob@example.com"
+    },
+    "S007": {
+        "name": "Neko",
+        "age": 24,
+        "course": "JAVA",
+        "marks": 88,
+        "email": "neko@example.com"
+    }
+}

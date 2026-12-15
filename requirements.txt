@@ -3,3 +3,6 @@ uvicorn[standard]
 pydantic
 pydantic[email]
 streamlit
+dotenv
+sqlalchemy
+psycopg[binary]
