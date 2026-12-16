@@ -128,7 +128,7 @@ from fastapi import Path, HTTPException, Depends
 from sqlalchemy.orm import Session
 
 
-@app.get("/student/{student_id}", response_model=StudentResponse)
+@app.get("/student/{student_id}", response_model=StudentResponse, tags=["GET ROUTE"])
 def get_student(
     student_id: str = Path(..., description="The Id of the student"),
     db: Session = Depends(get_db),
